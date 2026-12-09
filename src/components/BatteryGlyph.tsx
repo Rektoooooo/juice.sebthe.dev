@@ -41,14 +41,12 @@ export function BatteryGlyph({
         <mask id={id} maskUnits="userSpaceOnUse" x="0" y="0" width="23" height="12">
           <rect width="23" height="12" fill="white" />
           <text
-            x={start + textW / 2}
+            x={charging ? start + textW : 11.5}
             y={BASELINE}
-            textAnchor="middle"
+            textAnchor={charging ? "end" : "middle"}
             fontFamily="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Geist Variable', system-ui, sans-serif"
             fontWeight="700"
             fontSize="9.5"
-            textLength={textW}
-            lengthAdjust="spacingAndGlyphs"
             fill="black"
           >
             {label}

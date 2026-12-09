@@ -4,7 +4,7 @@ const ITEMS = [
   {
     term: "Time left",
     lead: "1:54 remaining. 2:03 until full.",
-    body: "macOS's own estimate under the percentage, and beside it how long you'd get at current usage.",
+    body: "macOS's own estimate under the percentage, plus how long you'd get at current usage.",
   },
   {
     term: "Energy Mode",

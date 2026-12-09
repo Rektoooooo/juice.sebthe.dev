@@ -196,8 +196,8 @@ export function Flow() {
               And what the charger could give.
             </h3>
             <p className="mt-3 max-w-[30rem] text-[17px] leading-[1.55] text-chalk-soft md:text-[19px]">
-              Under the flow, Juice says how much of the adapter's offer the Mac is taking. A 140 W brick on the wrong
-              cable, or a monitor's port that tops out early, stops being a mystery.
+              Under the flow, Juice says how much of the adapter's offer the Mac is taking: 87 W of the 94 W this
+              adapter offers.
             </p>
           </div>
         </div>

@@ -38,11 +38,12 @@ function Strip({ tone }: { tone: "light" | "dark" }) {
 export function Icon() {
   const [percent, setPercent] = useState(64);
   const [mode, setMode] = useState<Mode>("battery");
-  const state = isLow(percent)
-    ? "red: 10 % and under"
-    : mode === "saver"
+  const state =
+    mode === "saver"
       ? "yellow: Low Power Mode"
-      : "template: takes the menu bar's colour";
+      : isLow(percent)
+        ? "red: 10 % and under"
+        : "template: takes the menu bar's colour";
 
   return (
     <section id="icon" className="border-b border-rule py-24 md:py-36">

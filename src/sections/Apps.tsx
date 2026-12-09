@@ -27,7 +27,7 @@ function AppsCard() {
         {ROWS.map((r) => (
           <li key={r.name} className="flex items-center gap-4">
             {r.icon ? (
-              <img src={r.icon} alt="" width={36} height={36} className="size-9 rounded-[9px]" />
+              <img src={r.icon} alt="" width={40} height={40} className="-m-0.5 size-10" />
             ) : (
               <span className="flex size-9 items-center justify-center rounded-[9px] bg-white/7 text-chalk-soft">
                 <Laptop aria-hidden className="size-4" strokeWidth={2.2} />
