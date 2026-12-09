@@ -15,10 +15,7 @@ function Strip({ tone, label }: { tone: "dark" | "light"; label: string }) {
       >
         <Wifi aria-hidden className="size-[15px]" strokeWidth={2.25} />
         <Search aria-hidden className="size-[14px]" strokeWidth={2.5} />
-        <span className="flex items-center gap-1.5">
-          <span>80%</span>
-          <BatteryGlyph level={0.8} />
-        </span>
+        <BatteryGlyph percent={80} />
         <span className="hidden sm:inline">Wed 9 Dec 9:41</span>
       </div>
       <figcaption className="mt-3 text-center text-sm text-muted-foreground">{label}</figcaption>
