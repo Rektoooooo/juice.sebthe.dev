@@ -9,7 +9,7 @@ import { useInView, useSpring } from "../lib/motion";
 const READINGS = {
   a: { title: "At 59 %", adapter: 87, mac: 69, battery: 18, status: "2:32 until full" },
   b: { title: "At 72 %", adapter: 69, mac: 19, battery: 50, status: "1:08 until full" },
-  c: { title: "At 80 %", adapter: 15, mac: 15, battery: 0, status: "Charging on hold" },
+  c: { title: "At 100 %", adapter: 15, mac: 15, battery: 0, status: "Fully charged" },
 } as const;
 type ReadingId = keyof typeof READINGS;
 const OPTIONS = (Object.keys(READINGS) as ReadingId[]).map((id) => ({ id, title: READINGS[id].title }));
@@ -86,7 +86,7 @@ export function Flow() {
         <Reveal className="flex flex-wrap items-end justify-between gap-x-10 gap-y-8">
           <h2
             className="display text-[clamp(2.75rem,7.6vw,6.5rem)]"
-            aria-label={`${r.adapter} W in. ${r.mac} to the Mac. ${charging ? `${r.battery} to the battery.` : "Battery on hold."}`}
+            aria-label={`${r.adapter} W in. ${r.mac} to the Mac. ${charging ? `${r.battery} to the battery.` : "Battery full."}`}
           >
             <span aria-hidden className="block">
               {Math.round(adapter)} W in.
@@ -102,7 +102,7 @@ export function Flow() {
               <span className={cx("text-juice", !charging && "opacity-0")}>
                 {Math.max(1, Math.round(battery))} to the battery.
               </span>
-              <span className={cx("text-chalk/45", charging && "opacity-0")}>Battery on hold.</span>
+              <span className={cx("text-chalk/45", charging && "opacity-0")}>Battery full.</span>
             </span>
           </h2>
           <div className="flex flex-col items-start gap-3 lg:items-end lg:pb-3">
@@ -127,7 +127,7 @@ export function Flow() {
                 preserveAspectRatio="none"
                 className="h-full min-w-0 flex-1"
                 role="img"
-                aria-label={`Power flow: ${r.adapter} watts from the adapter, ${r.mac} to the Mac${charging ? `, ${r.battery} to the battery` : ", battery on hold"}. Band thickness is watts.`}
+                aria-label={`Power flow: ${r.adapter} watts from the adapter, ${r.mac} to the Mac${charging ? `, ${r.battery} to the battery` : ", battery full"}. Band thickness is watts.`}
               >
                 <defs>
                   <linearGradient id="to-mac" x1="0" x2="1" y1="0" y2="0">
@@ -199,7 +199,7 @@ export function Flow() {
                         {Math.max(1, Math.round(battery))} W
                       </span>
                       <span className={cx(charging && "opacity-0")} aria-hidden={charging}>
-                        On hold
+                        Full
                       </span>
                     </p>
                     <p className={captionClass}>Battery</p>
