@@ -20,7 +20,7 @@ const bg = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" hei
   </defs>
   <rect width="${W}" height="${H}" fill="#09090b"/><rect width="${W}" height="${H}" fill="url(#g)"/>
   <text x="90" y="425" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#f2f2f7" letter-spacing="-3">Juice</text>
-  <text x="92" y="487" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="36" fill="#a1a1a6">Your battery, in more detail.</text>
+  <text x="92" y="487" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="36" fill="#a1a1a6">The battery icon, opened up.</text>
 </svg>`);
 
 await sharp(bg)

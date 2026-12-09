@@ -1,25 +1,25 @@
-import { Nav } from "./components/Nav";
+import { MenuBar } from "./components/MenuBar";
+import { Apps } from "./sections/Apps";
+import { Chart } from "./sections/Chart";
 import { Closing } from "./sections/Closing";
-import { Features } from "./sections/Features";
-import { Footer } from "./sections/Footer";
+import { Flow } from "./sections/Flow";
 import { Hero } from "./sections/Hero";
-import { MenuBar } from "./sections/MenuBar";
-import { Privacy } from "./sections/Privacy";
-import { Settings } from "./sections/Settings";
+import { Icon } from "./sections/Icon";
+import { Rest } from "./sections/Rest";
 
 export default function App() {
   return (
     <>
-      <Nav />
+      <MenuBar />
       <main>
         <Hero />
-        <Features />
-        <MenuBar />
-        <Settings />
-        <Privacy />
+        <Icon />
+        <Flow />
+        <Apps />
+        <Chart />
+        <Rest />
         <Closing />
       </main>
-      <Footer />
     </>
   );
 }
