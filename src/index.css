@@ -28,7 +28,8 @@
   --color-heavy: #ff9400;
 
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-spring: cubic-bezier(0.3, 1.35, 0.5, 1);
+  /* One family: a soft ease-out for fades and clips, the same curve with a little overshoot for movement. */
+  --ease-spring: cubic-bezier(0.22, 1.18, 0.36, 1);
 }
 
 @layer base {
@@ -94,7 +95,7 @@
 @keyframes panel-drop {
   from {
     opacity: 0;
-    transform: translateY(-14px) scale(0.955);
+    transform: translate3d(0, -12px, 0) scale(0.95);
   }
   to {
     opacity: 1;
@@ -111,6 +112,11 @@
     transform: none;
   }
 }
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
 @keyframes current {
   to {
     stroke-dashoffset: -64;
@@ -119,10 +125,45 @@
 
 .panel-drop {
   transform-origin: 78% 0%;
-  animation: panel-drop 0.62s var(--ease-spring) 0.35s both;
+  animation: panel-drop 0.46s var(--ease-spring) 0.18s both;
 }
 .rise {
-  animation: rise 0.8s var(--ease-out-soft) both;
+  animation: rise 0.5s var(--ease-spring) both;
+}
+
+/* Scroll reveals: opacity and transform only, once. */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity 0.45s var(--ease-out-soft),
+    transform 0.5s var(--ease-spring);
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+.fade-in {
+  animation: fade-in 0.35s var(--ease-out-soft) both;
+}
+.paused .current {
+  animation-play-state: paused;
+}
+
+/* Battery chart bars: each is a full-height strip, revealed from the bottom by its clip. */
+.bar {
+  position: absolute;
+  inset: 0 auto 0 0;
+  transform-origin: 0 100%;
+  transition:
+    transform 0.5s var(--ease-spring),
+    clip-path 0.5s var(--ease-out-soft),
+    opacity 0.3s var(--ease-out-soft),
+    background-color 0.3s var(--ease-out-soft);
+}
+.wash {
+  transform-origin: 0 50%;
+  transition: transform 0.5s var(--ease-out-soft);
 }
 .current {
   stroke-dasharray: 2 30;
@@ -174,5 +215,10 @@
     animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
   }
 }

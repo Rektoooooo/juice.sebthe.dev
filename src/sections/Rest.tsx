@@ -1,3 +1,4 @@
+import { Reveal } from "../components/Reveal";
 import notifications from "../assets/settings-notifications.png";
 
 const ITEMS = [
@@ -28,7 +29,7 @@ export function Rest() {
   return (
     <section className="bg-paper-deep py-24 md:py-36">
       <div className="wrap grid items-start gap-x-20 gap-y-16 lg:grid-cols-[1fr_minmax(0,440px)]">
-        <div>
+        <Reveal>
           <h2 className="display text-[clamp(2.5rem,5.2vw,4.25rem)]">
             Also in <span className="text-ink/38">the panel.</span>
           </h2>
@@ -48,18 +49,20 @@ export function Rest() {
               </div>
             ))}
           </dl>
-        </div>
-        <figure className="lg:sticky lg:top-20">
-          <img
-            src={notifications}
-            alt="Juice Settings, Notifications: Charged at 80 %, Low battery at 20 %, and App draining the battery above 10 W, each with its own switch."
-            width={960}
-            height={1018}
-            loading="lazy"
-            className="h-auto w-full"
-          />
-          <figcaption className="note mt-2 text-center text-ink-soft">Settings › Notifications</figcaption>
-        </figure>
+        </Reveal>
+        <Reveal className="lg:sticky lg:top-20" delay={80}>
+          <figure>
+            <img
+              src={notifications}
+              alt="Juice Settings, Notifications: Charged at 80 %, Low battery at 20 %, and App draining the battery above 10 W, each with its own switch."
+              width={960}
+              height={1018}
+              loading="lazy"
+              className="h-auto w-full"
+            />
+            <figcaption className="note mt-2 text-center text-ink-soft">Settings › Notifications</figcaption>
+          </figure>
+        </Reveal>
       </div>
     </section>
   );

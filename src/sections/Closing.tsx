@@ -1,3 +1,4 @@
+import { Reveal } from "../components/Reveal";
 import icon from "../assets/icon.png";
 import { DownloadButton } from "../components/Download";
 import { AUTHOR, PERSONAL_SITE, REQUIREMENTS, VERSION, YEAR } from "../lib/product";
@@ -14,12 +15,14 @@ export function Closing() {
   return (
     <section id="privacy" className="bg-graphite text-chalk">
       <div className="wrap pt-24 md:pt-36">
-        <p className="note text-chalk-soft">What Juice itself uses, about</p>
-        <p className="display mt-4 text-[clamp(4.25rem,19vw,15rem)] whitespace-nowrap">
-          0.006<span className="text-juice"> W</span>
-        </p>
+        <Reveal>
+          <p className="note text-chalk-soft">What Juice itself uses, about</p>
+          <p className="display mt-4 text-[clamp(4.25rem,19vw,15rem)] whitespace-nowrap">
+            0.006<span className="text-juice"> W</span>
+          </p>
+        </Reveal>
         <div className="mt-10 h-px bg-white/45 md:mt-14" />
-        <div className="mt-5 grid gap-x-20 gap-y-14 lg:grid-cols-[1fr_1.15fr]">
+        <Reveal className="mt-5 grid gap-x-20 gap-y-14 lg:grid-cols-[1fr_1.15fr]">
           <p className="max-w-[28rem] text-[17px] leading-[1.55] text-chalk-soft md:text-[19px]">
             On the panel's own scale, 0.44 points to the watt, that is a band 0.003 points thick. The line above is
             generous.
@@ -32,7 +35,7 @@ export function Closing() {
               </div>
             ))}
           </dl>
-        </div>
+        </Reveal>
 
         <div
           id="download"

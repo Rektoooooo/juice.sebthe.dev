@@ -1,3 +1,4 @@
+import { Reveal } from "../components/Reveal";
 import { ArrowUpRight, Laptop } from "lucide-react";
 import airflow from "../assets/app-airflow.png";
 import bow from "../assets/app-bow.png";
@@ -59,7 +60,7 @@ export function Apps() {
   return (
     <section id="apps" className="border-b border-rule py-24 md:py-36">
       <div className="wrap grid items-center gap-x-20 gap-y-14 lg:grid-cols-[1fr_1.05fr]">
-        <div>
+        <Reveal>
           <h2 className="display text-[clamp(2.5rem,5.2vw,4.25rem)]">
             Which app.
             <br />
@@ -86,8 +87,10 @@ export function Apps() {
               </dd>
             </div>
           </dl>
-        </div>
-        <AppsCard />
+        </Reveal>
+        <Reveal delay={80}>
+          <AppsCard />
+        </Reveal>
       </div>
     </section>
   );
