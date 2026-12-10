@@ -11,7 +11,7 @@ Landing page for Juice, a macOS menu bar battery app. Live at https://juice.sebt
 - No test suite. Before calling a change done: `npm run build` and `npm run format:check`, then look at the page.
 
 ## Stack and skills
-Vite 8, React 19, TypeScript 7, Tailwind CSS 4 (`@tailwindcss/vite`), Geist via Fontsource, lucide-react. One column of sections in `src/sections`, shared pieces in `src/components`, constants (download URL, version, requirements) in `src/lib/product.ts`, images in `src/assets`. `public/` holds static files plus the DMG, the Sparkle feed and the update archives.
+Vite 8, React 19, TypeScript 7, Tailwind CSS 4 (`@tailwindcss/vite`), Geist via Fontsource, lucide-react. One column of sections in `src/sections`, shared pieces in `src/components`, constants (download URL, requirements) in `src/lib/product.ts`; the version shown is the newest one in `public/appcast.xml`, read at build time in `vite.config.ts`, images in `src/assets`. `public/` holds static files plus the DMG, the Sparkle feed and the update archives.
 Skills: `frontend-design`, `vercel-react-best-practices`, `web-design-guidelines`, `visual-verify`; `seo` and the `seo-*` skills for marketing work.
 
 ## Deploy
