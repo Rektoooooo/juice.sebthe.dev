@@ -3,6 +3,22 @@
   <channel>
     <title>Juice</title>
     <item>
+      <title>1.0.1</title>
+      <pubDate>Thu, 10 Dec 2026 08:03:22 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Juice 1.0.1</h3>
+<ul>
+  <li>With a charge limit set in Battery settings, the time shown while charging now counts down to your limit (“0:04 until 80%”), not to 100%. macOS's own estimate ignores the limit.</li>
+  <li>At the limit, the panel says so: “Charging stops at your 80% limit.”</li>
+  <li>On power but not charging (at the limit, on hold or full), the menu bar icon shows a plug beside the percentage, as Apple's does.</li>
+  <li>The 24-hour chart no longer has gaps for the hours your Mac was asleep: the level carries across between the readings on either side.</li>
+</ul>
+]]></description>
+      <enclosure url="https://juice.sebthe.dev/updates/Juice-1.0.1.zip" sparkle:edSignature="XbY9vQAyUfgpcF15jqqKwSdY03oZpdikP8pYo0eCytQUAEQIh6wySd90EEMAPSi1KzveYyLjzxsPK36v2Ia3Dg==" length="1995909" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.0.0</title>
       <pubDate>Wed, 09 Dec 2026 23:01:30 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
