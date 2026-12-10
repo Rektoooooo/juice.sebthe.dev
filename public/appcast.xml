@@ -3,6 +3,22 @@
   <channel>
     <title>Juice</title>
     <item>
+      <title>1.0.2</title>
+      <pubDate>Thu, 10 Dec 2026 13:36:57 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Juice 1.0.2</h3>
+<ul>
+  <li>Apps that work the graphics chip, such as a local AI model, now show their real power in the Apps list. Before, only processor power was counted, so their GPU use landed in “macOS &amp; Display”.</li>
+  <li>For heavy GPU work, Juice also estimates the memory power it causes, which macOS doesn't report per app. The note under the list says when an estimate is included.</li>
+  <li>“At current usage” follows the last few minutes instead of the last few seconds, so a short burst no longer swings it from hours to minutes.</li>
+  <li>A new install window when you open the download.</li>
+</ul>
+]]></description>
+      <enclosure url="https://juice.sebthe.dev/updates/Juice-1.0.2.zip" sparkle:edSignature="93brpD6iTGAur8mdDNXoV7TW0ksJWmEjMko6N97XT8usb+sloQUN0ht2RCZ7nJRV4+NoSEDpJNjfFn4QGW4dDw==" length="2009189" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.0.1</title>
       <pubDate>Thu, 10 Dec 2026 08:03:22 +0000</pubDate>
       <sparkle:version>13</sparkle:version>
