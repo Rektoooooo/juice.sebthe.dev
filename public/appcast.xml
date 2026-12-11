@@ -3,6 +3,22 @@
   <channel>
     <title>Juice</title>
     <item>
+      <title>1.0.4</title>
+      <pubDate>Fri, 11 Dec 2026 13:34:00 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Juice 1.0.4</h3>
+<ul>
+  <li>The Apps list now uses macOS's own per-app energy counters, the ones Activity Monitor groups by app. Work an app hands to short-lived helpers, like the compiler runs of a build, is now counted under that app instead of “macOS &amp; Display”.</li>
+  <li>The iOS Simulator shows as one “Simulator” row instead of hundreds of tiny ones.</li>
+  <li>“macOS &amp; Display” now leaves out every app, not just the ones on screen, so it no longer swells when many apps are busy.</li>
+  <li>The memory estimate for heavy GPU work goes only to the apps doing that work, and it no longer mistakes loading a model from disk for your Mac's idle level.</li>
+</ul>
+]]></description>
+      <enclosure url="https://juice.sebthe.dev/updates/Juice-1.0.4.zip" sparkle:edSignature="DR3IjzbQvbmuWGLYjaWEorjvEMalTG6ZI7GxtAggpw3veTPzTnrziwMyexDWqw0Lj7xQOfxQHtWwba8O3wx4Ag==" length="2018468" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.0.3</title>
       <pubDate>Thu, 10 Dec 2026 14:09:17 +0000</pubDate>
       <sparkle:version>20</sparkle:version>
