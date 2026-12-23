@@ -4,7 +4,8 @@ export const DOWNLOAD_URL = "/Juice.dmg";
 declare const __JUICE_VERSION__: string;
 export const VERSION = __JUICE_VERSION__;
 export const REQUIREMENTS = "macOS 26 or later · Apple silicon";
-export const PERSONAL_SITE = "https://sebkucera.dev";
+export const PERSONAL_SITE = "https://sebthe.dev";
+export const X_PROFILE = "https://x.com/Rektoooooo";
 export const YEAR = 2026;
 export const AUTHOR = "Sebastian Kucera";
 

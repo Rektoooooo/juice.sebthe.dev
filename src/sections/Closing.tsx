@@ -1,7 +1,7 @@
 import { Reveal } from "../components/Reveal";
 import icon from "../assets/icon.png";
 import { DownloadButton } from "../components/Download";
-import { AUTHOR, PERSONAL_SITE, REQUIREMENTS, VERSION, YEAR } from "../lib/product";
+import { AUTHOR, PERSONAL_SITE, REQUIREMENTS, VERSION, X_PROFILE, YEAR } from "../lib/product";
 
 const LEDGER = [
   ["Price", "Free"],
@@ -70,7 +70,16 @@ export function Closing() {
               rel="noopener"
               className="text-chalk underline decoration-white/30 underline-offset-4 transition-colors hover:decoration-juice"
             >
-              sebkucera.dev
+              sebthe.dev
+            </a>
+            {" · "}
+            <a
+              href={X_PROFILE}
+              target="_blank"
+              rel="noopener"
+              className="text-chalk underline decoration-white/30 underline-offset-4 transition-colors hover:decoration-juice"
+            >
+              @Rektoooooo on X
             </a>
           </p>
         </footer>
