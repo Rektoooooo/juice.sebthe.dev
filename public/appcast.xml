@@ -3,6 +3,20 @@
   <channel>
     <title>Juice</title>
     <item>
+      <title>1.0.5</title>
+      <pubDate>Tue, 29 Dec 2026 20:12:23 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Juice 1.0.5</h3>
+<ul>
+  <li>The time left no longer gets stuck on a wrong number such as “20:00 remaining”. After hours of near-idle, macOS's own estimate can stay far too high once you start working; Juice now checks it against your recent use and shows its own “About …” time when the two don't fit.</li>
+  <li>The menu bar time and the low battery notification use the same checked time.</li>
+</ul>
+]]></description>
+      <enclosure url="https://juice.sebthe.dev/updates/Juice-1.0.5.zip" sparkle:edSignature="+UjT7s7M+WU8SvlPx/CQHSFEQEFusJtDsJzNrBNrrFgargXWdrgetN1HArfU2NAVIbbKpQrRnxmbEIUCGRUtCw==" length="2022157" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.0.4</title>
       <pubDate>Fri, 11 Dec 2026 13:34:00 +0000</pubDate>
       <sparkle:version>22</sparkle:version>
